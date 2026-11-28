@@ -7,7 +7,7 @@ name = "Mitra"
 description.en = "Federated micro-blogging platform"
 description.fr = "Plateforme de micro-blogging fédéré"
 
-version = "6.0.1~ynh1"
+version = "6.1.0~ynh1"
 
 maintainers = ["Papa Dragon"]
 
@@ -48,13 +48,13 @@ ram.runtime = "50M"
 
     [resources.sources]
     [resources.sources.main]
-    url = "https://codeberg.org/silverpill/mitra/archive/v6.0.1.tar.gz"
-    sha256 = "96f61823855893af51ae3f36b460ab60bed2fe319d491357cf3a132bbc4b4a42"
+    url = "https://codeberg.org/silverpill/mitra/archive/v6.1.0.tar.gz"
+    sha256 = "8f59ff319a6acad28e13e8046ceaf0efb9aa2d577aeadebf5227725b70f1e564"
     autoupdate.strategy = "latest_forgejo_release"
 
     [resources.sources.mitra-web]
-    url = "https://codeberg.org/silverpill/mitra-web/archive/v6.0.1.tar.gz"
-    sha256 = "9c26ba0bd2cf2a4de014be8d45c9011b117e630141467b8af54f8643256c9407"
+    url = "https://codeberg.org/silverpill/mitra-web/archive/v6.1.0.tar.gz"
+    sha256 = "6abb0d0cbc9a89a2a30a67e5dfec1db97d595bfe62b6f056b1125463b96f0986"
     autoupdate.upstream = "https://codeberg.org/silverpill/mitra-web"
     autoupdate.strategy = "latest_forgejo_release"
 
