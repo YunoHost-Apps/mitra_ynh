@@ -1,5 +1,5 @@
 [Unit]
-Description=Mitra: Federated micro-blogging platform
+Description=Mitra: federated micro-blogging platform
 After=postgresql.service
 Requires=postgresql.service
 
