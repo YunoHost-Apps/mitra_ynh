@@ -91,26 +91,21 @@ ynh_config_add_logrotate "/var/log/$app/$app.log"
 ynh_exec_as_app touch "/var/log/$app/$app.log"
 
 #=================================================
-# SETUP & START SERVICE
+# SYSTEM CONFIGURATION
 #=================================================
+ynh_script_progression "Adding system configurations related to $app..."
+
+ynh_config_add_nginx
 
 ynh_config_add_systemd
 yunohost service add "$app" --description="Federated micro-blogging platform"
 
+#=================================================
+# START SYSTEMD SERVICE
+#=================================================
 ynh_script_progression "Starting $app's systemd service..."
+
 ynh_systemctl --service="$app" --action="start" --log_path="systemd"
-
-#=================================================
-# NGINX CONFIGURATION
-#=================================================
-ynh_script_progression "Configuring Nginx..."
-
-# Create a dedicated NGINX config
-ynh_config_add_nginx
-
-#=================================================
-# SETUP FAIL2BAN
-#=================================================
 
 #=================================================
 # END OF SCRIPT
